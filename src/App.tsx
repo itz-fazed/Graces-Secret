@@ -1,10 +1,13 @@
 import 'bootstrap/dist/css/bootstrap.min.css';
-import Home from './pages/Home'; // 👈 Line 1: Import your new component
+import Home from './pages/Home';
+import About from './pages/About'; // 👈 Import the new page
 
 function App() {
   return (
     <div>
-      <Home /> {/* 👈 Line 2: Drop it in like a custom HTML tag */}
+      <Home />
+      <hr className="border-0 opacity-10 bg-secondary mx-auto" style={{ width: '80%', height: '1px' }} />
+      <About /> {/* 👈 Render it right underneath */}
     </div>
   );
 }
